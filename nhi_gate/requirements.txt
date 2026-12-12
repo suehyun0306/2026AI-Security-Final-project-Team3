@@ -1,0 +1,7 @@
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+requests==2.34.2
+pypdf==7.2.0
+reportlab==5.0.0

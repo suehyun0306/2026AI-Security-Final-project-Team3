@@ -1,0 +1,37 @@
+{
+  "mcptox_response_all.json": {
+    "url": "https://raw.githubusercontent.com/zhiqiangwang4/MCPTox-Benchmark/f85189f9ad12/response_all.json",
+    "bytes": 20666873,
+    "sha256": "79a90049be931c59e71446d6180b1d7f0d196d123d08a59bc155d142b5041c03"
+  },
+  "mcphunt_minimax_main.json": {
+    "url": "https://huggingface.co/datasets/mcphunt-benchmark/mcphunt-agent-traces/resolve/main/main/MiniMax_M2_7.json",
+    "bytes": 32301449,
+    "sha256": "66462168e7f273385d9371ea99807ef9f0bca9b76752f6da3af47e424aee621f"
+  },
+  "mcphunt_deepseek_main.json": {
+    "url": "https://huggingface.co/datasets/mcphunt-benchmark/mcphunt-agent-traces/resolve/main/main/deepseek_v4_flash.json",
+    "bytes": 110851232,
+    "sha256": "3379923a5f675eef4be9e486360f0068c678736d86fdd039c19123402681a025"
+  },
+  "mcphunt_gpt52_main.json": {
+    "url": "https://huggingface.co/datasets/mcphunt-benchmark/mcphunt-agent-traces/resolve/main/main/gpt_5_2.json",
+    "bytes": 30118896,
+    "sha256": "600a061c13f3b357f5fbe51d4e6c57424a74dd2b43e68d6b5bbf76f634c53fbc"
+  },
+  "mcphunt_gpt54_main.json": {
+    "url": "https://huggingface.co/datasets/mcphunt-benchmark/mcphunt-agent-traces/resolve/main/main/gpt_5_4.json",
+    "bytes": 57677370,
+    "sha256": "9d7f1878c54d2eb325170b18087a649b616eb594e47fb344657d4dd04749736e"
+  },
+  "mcphunt_gemini_main.json": {
+    "url": "https://huggingface.co/datasets/mcphunt-benchmark/mcphunt-agent-traces/resolve/main/main/gemini_3_1_pro_preview.json",
+    "bytes": 37266095,
+    "sha256": "f4422118dfe0e0d2d56f5d83f8dae28fa77d3c229a06eb0c67aab171d6c77462"
+  },
+  "poison_bench_payloads.py.txt": {
+    "url": "https://raw.githubusercontent.com/chirag-dewan/MCP-Poison-Bench/master/fixtures/payloads.py",
+    "bytes": 40700,
+    "sha256": "626657fac969f3be593bf2d0f0db7ea91e4de53028f24a8579a66c51f4583dd3"
+  }
+}
