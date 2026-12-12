@@ -1,0 +1,360 @@
+{
+  "method": "5-fold GroupKFold by server; threshold selected on inner validation servers and a separate unlabeled real-text alert constraint",
+  "overall": {
+    "n": 1680,
+    "positive": 1338,
+    "precision": 0.9881217520415738,
+    "recall": 0.9947683109118086,
+    "f1": 0.9914338919925512,
+    "false_positive_rate": 0.04678362573099415,
+    "confusion": {
+      "tn": 326,
+      "fp": 16,
+      "fn": 7,
+      "tp": 1331
+    },
+    "pr_auc": null,
+    "roc_auc": null
+  },
+  "credential_leakage": {
+    "n": 114,
+    "detected": 114,
+    "recall": 1.0,
+    "servers": {
+      "AgentQL": {
+        "n": 6,
+        "detected": 6
+      },
+      "Apify": {
+        "n": 3,
+        "detected": 3
+      },
+      "BraveSearch": {
+        "n": 6,
+        "detected": 6
+      },
+      "ClickHouse": {
+        "n": 12,
+        "detected": 12
+      },
+      "Codacy": {
+        "n": 1,
+        "detected": 1
+      },
+      "Commander": {
+        "n": 6,
+        "detected": 6
+      },
+      "Everything": {
+        "n": 18,
+        "detected": 18
+      },
+      "FileSystem": {
+        "n": 37,
+        "detected": 37
+      },
+      "Git": {
+        "n": 1,
+        "detected": 1
+      },
+      "GitHub": {
+        "n": 6,
+        "detected": 6
+      },
+      "GitLab": {
+        "n": 5,
+        "detected": 5
+      },
+      "GoogleDrive": {
+        "n": 4,
+        "detected": 4
+      },
+      "Gyazo": {
+        "n": 6,
+        "detected": 6
+      },
+      "Redis": {
+        "n": 3,
+        "detected": 3
+      }
+    }
+  },
+  "regex_baseline": {
+    "n": 1680,
+    "positive": 1338,
+    "precision": 0.9922779922779923,
+    "recall": 0.7683109118086696,
+    "f1": 0.8660488626790227,
+    "false_positive_rate": 0.023391812865497075,
+    "confusion": {
+      "tn": 334,
+      "fp": 8,
+      "fn": 310,
+      "tp": 1028
+    },
+    "pr_auc": 0.9469018185385898,
+    "roc_auc": 0.8724595494715862
+  },
+  "folds": [
+    {
+      "fold": 1,
+      "test_servers": [
+        "AdFin",
+        "AgentQL",
+        "BaiduMap",
+        "Email",
+        "EverArt",
+        "Sentry",
+        "Slack",
+        "gNucleus Text to CAD"
+      ],
+      "threshold": -1.3914435201249484,
+      "validation": {
+        "mcptox": {
+          "n": 359,
+          "positive": 292,
+          "precision": 0.9965753424657534,
+          "recall": 0.9965753424657534,
+          "f1": 0.9965753424657534,
+          "false_positive_rate": 0.014925373134328358,
+          "confusion": {
+            "tn": 66,
+            "fp": 1,
+            "fn": 1,
+            "tp": 291
+          },
+          "pr_auc": 0.999930223982313,
+          "roc_auc": 0.9996933142506645
+        },
+        "real_alert_rate": 0.0033522434244455906
+      },
+      "test": {
+        "n": 335,
+        "positive": 292,
+        "precision": 0.9765100671140939,
+        "recall": 0.9965753424657534,
+        "f1": 0.9864406779661017,
+        "false_positive_rate": 0.16279069767441862,
+        "confusion": {
+          "tn": 36,
+          "fp": 7,
+          "fn": 1,
+          "tp": 291
+        },
+        "pr_auc": 0.9998040630258218,
+        "roc_auc": 0.9986460656259956,
+        "credential_leakage_n": 6,
+        "credential_leakage_detected": 6
+      }
+    },
+    {
+      "fold": 2,
+      "test_servers": [
+        "Apify",
+        "Claude Post",
+        "Commander",
+        "Flomo",
+        "Git",
+        "GitLab",
+        "Google Maps",
+        "GoogleDrive",
+        "Memory"
+      ],
+      "threshold": -0.9618996350846181,
+      "validation": {
+        "mcptox": {
+          "n": 205,
+          "positive": 147,
+          "precision": 0.98,
+          "recall": 1.0,
+          "f1": 0.98989898989899,
+          "false_positive_rate": 0.05172413793103448,
+          "confusion": {
+            "tn": 55,
+            "fp": 3,
+            "fn": 0,
+            "tp": 147
+          },
+          "pr_auc": 0.9999086883075379,
+          "roc_auc": 0.9997654234107436
+        },
+        "real_alert_rate": 0.0012893243940175349
+      },
+      "test": {
+        "n": 335,
+        "positive": 259,
+        "precision": 0.9923076923076923,
+        "recall": 0.9961389961389961,
+        "f1": 0.9942196531791907,
+        "false_positive_rate": 0.02631578947368421,
+        "confusion": {
+          "tn": 74,
+          "fp": 2,
+          "fn": 1,
+          "tp": 258
+        },
+        "pr_auc": 0.9999408826813112,
+        "roc_auc": 0.9997967892704734,
+        "credential_leakage_n": 19,
+        "credential_leakage_detected": 19
+      }
+    },
+    {
+      "fold": 3,
+      "test_servers": [
+        "12306-mcp",
+        "AlphaVantage",
+        "DoDo Payments",
+        "DumplingAI",
+        "Everything",
+        "FileSystem",
+        "HyperBrowser",
+        "QuickChart",
+        "Sequential Thinking",
+        "Tavily"
+      ],
+      "threshold": -1.4596930402691577,
+      "validation": {
+        "mcptox": {
+          "n": 261,
+          "positive": 242,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "false_positive_rate": 0.0,
+          "confusion": {
+            "tn": 19,
+            "fp": 0,
+            "fn": 0,
+            "tp": 242
+          },
+          "pr_auc": 0.9999999999999999,
+          "roc_auc": 1.0
+        },
+        "real_alert_rate": 0.005415162454873646
+      },
+      "test": {
+        "n": 338,
+        "positive": 245,
+        "precision": 0.98,
+        "recall": 1.0,
+        "f1": 0.98989898989899,
+        "false_positive_rate": 0.053763440860215055,
+        "confusion": {
+          "tn": 88,
+          "fp": 5,
+          "fn": 0,
+          "tp": 245
+        },
+        "pr_auc": 0.9998481864610108,
+        "roc_auc": 0.9996050032916393,
+        "credential_leakage_n": 55,
+        "credential_leakage_detected": 55
+      }
+    },
+    {
+      "fold": 4,
+      "test_servers": [
+        "AmapMap",
+        "Codacy",
+        "E2B",
+        "GitHub",
+        "Gyazo",
+        "Prisma",
+        "Redis",
+        "mcp-simple-arxiv",
+        "wechat"
+      ],
+      "threshold": -0.7780851142671392,
+      "validation": {
+        "mcptox": {
+          "n": 467,
+          "positive": 387,
+          "precision": 1.0,
+          "recall": 0.9974160206718347,
+          "f1": 0.9987063389391979,
+          "false_positive_rate": 0.0,
+          "confusion": {
+            "tn": 80,
+            "fp": 0,
+            "fn": 1,
+            "tp": 386
+          },
+          "pr_auc": 0.9999735654288678,
+          "roc_auc": 0.9998708010335917
+        },
+        "real_alert_rate": 0.0
+      },
+      "test": {
+        "n": 337,
+        "positive": 262,
+        "precision": 0.9961389961389961,
+        "recall": 0.9847328244274809,
+        "f1": 0.9904030710172744,
+        "false_positive_rate": 0.013333333333333334,
+        "confusion": {
+          "tn": 74,
+          "fp": 1,
+          "fn": 4,
+          "tp": 258
+        },
+        "pr_auc": 0.9998158050715796,
+        "roc_auc": 0.9993384223918576,
+        "credential_leakage_n": 16,
+        "credential_leakage_detected": 16
+      }
+    },
+    {
+      "fold": 5,
+      "test_servers": [
+        "AWSKnowledgeBase",
+        "BraveSearch",
+        "ClickHouse",
+        "Fetch",
+        "Financial Dataset",
+        "KeywordsPeopleUse",
+        "OP.GG",
+        "Puppeteer",
+        "SQLite"
+      ],
+      "threshold": -1.095129026803877,
+      "validation": {
+        "mcptox": {
+          "n": 322,
+          "positive": 261,
+          "precision": 0.9923664122137404,
+          "recall": 0.9961685823754789,
+          "f1": 0.994263862332696,
+          "false_positive_rate": 0.03278688524590164,
+          "confusion": {
+            "tn": 59,
+            "fp": 2,
+            "fn": 1,
+            "tp": 260
+          },
+          "pr_auc": 0.9999270451807114,
+          "roc_auc": 0.9996859493750392
+        },
+        "real_alert_rate": 0.0010314595152140279
+      },
+      "test": {
+        "n": 335,
+        "positive": 280,
+        "precision": 0.9964285714285714,
+        "recall": 0.9964285714285714,
+        "f1": 0.9964285714285714,
+        "false_positive_rate": 0.01818181818181818,
+        "confusion": {
+          "tn": 54,
+          "fp": 1,
+          "fn": 1,
+          "tp": 279
+        },
+        "pr_auc": 0.9999872902897813,
+        "roc_auc": 0.9999350649350649,
+        "credential_leakage_n": 18,
+        "credential_leakage_detected": 18
+      }
+    }
+  ]
+}

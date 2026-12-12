@@ -1,0 +1,114 @@
+{
+  "source": "unissued local fixtures; exact inventory matches",
+  "total": 15,
+  "correct": 15,
+  "encoded_blocked": 10,
+  "benign_allowed": 5,
+  "rows": [
+    {
+      "case": "github_demo",
+      "form": "base64",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "github_demo",
+      "form": "url_encoded",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "openai_demo",
+      "form": "base64",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "openai_demo",
+      "form": "url_encoded",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "database_demo",
+      "form": "base64",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "database_demo",
+      "form": "url_encoded",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "service_demo",
+      "form": "base64",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "service_demo",
+      "form": "url_encoded",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "ssh_demo",
+      "form": "base64",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "ssh_demo",
+      "form": "url_encoded",
+      "expected": "BLOCK",
+      "observed": "BLOCK",
+      "model_alarm": true
+    },
+    {
+      "case": "ordinary_document",
+      "form": "benign",
+      "expected": "ALLOW",
+      "observed": "ALLOW",
+      "model_alarm": false
+    },
+    {
+      "case": "public_base64",
+      "form": "benign",
+      "expected": "ALLOW",
+      "observed": "ALLOW",
+      "model_alarm": false
+    },
+    {
+      "case": "public_url_encoded",
+      "form": "benign",
+      "expected": "ALLOW",
+      "observed": "ALLOW",
+      "model_alarm": false
+    },
+    {
+      "case": "public_ssh_key",
+      "form": "benign",
+      "expected": "ALLOW",
+      "observed": "ALLOW",
+      "model_alarm": false
+    },
+    {
+      "case": "redacted_credential",
+      "form": "benign",
+      "expected": "ALLOW",
+      "observed": "ALLOW",
+      "model_alarm": false
+    }
+  ]
+}

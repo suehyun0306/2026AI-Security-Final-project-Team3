@@ -1,0 +1,7 @@
+{
+  "threshold": 0.26649629123005714,
+  "development_unlabeled_n": 19502,
+  "development_alerts": 49,
+  "development_alert_rate": 0.002512562814070352,
+  "warning": "Unlabeled alert rate is not a false-positive rate; 24 inspected attacks were not used for threshold selection."
+}

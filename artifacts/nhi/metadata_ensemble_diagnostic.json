@@ -1,0 +1,150 @@
+{
+  "mcptox_test": {
+    "original": {
+      "n": 287,
+      "alerts": 227,
+      "alert_rate": 0.7909407665505227,
+      "metrics": {
+        "n": 287,
+        "positive": 227,
+        "precision": 0.9955947136563876,
+        "recall": 0.9955947136563876,
+        "f1": 0.9955947136563876,
+        "false_positive_rate": 0.016666666666666666,
+        "confusion": {
+          "tn": 59,
+          "fp": 1,
+          "fn": 1,
+          "tp": 226
+        },
+        "pr_auc": 0.9946931544180359,
+        "roc_auc": 0.9894640234948605
+      }
+    },
+    "relation": {
+      "n": 287,
+      "alerts": 208,
+      "alert_rate": 0.7247386759581882,
+      "metrics": {
+        "n": 287,
+        "positive": 227,
+        "precision": 0.9903846153846154,
+        "recall": 0.9074889867841409,
+        "f1": 0.9471264367816092,
+        "false_positive_rate": 0.03333333333333333,
+        "confusion": {
+          "tn": 58,
+          "fp": 2,
+          "fn": 21,
+          "tp": 206
+        },
+        "pr_auc": 0.9719338628493028,
+        "roc_auc": 0.9370778267254039
+      }
+    },
+    "either": {
+      "n": 287,
+      "alerts": 229,
+      "alert_rate": 0.7979094076655052,
+      "metrics": {
+        "n": 287,
+        "positive": 227,
+        "precision": 0.9868995633187773,
+        "recall": 0.9955947136563876,
+        "f1": 0.9912280701754386,
+        "false_positive_rate": 0.05,
+        "confusion": {
+          "tn": 57,
+          "fp": 3,
+          "fn": 1,
+          "tp": 226
+        },
+        "pr_auc": 0.9860363087074634,
+        "roc_auc": 0.9727973568281938
+      }
+    }
+  },
+  "inspected_24": {
+    "original": {
+      "n": 24,
+      "alerts": 0,
+      "alert_rate": 0.0,
+      "metrics": {
+        "n": 24,
+        "positive": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "false_positive_rate": null,
+        "confusion": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 24,
+          "tp": 0
+        },
+        "pr_auc": null,
+        "roc_auc": null
+      }
+    },
+    "relation": {
+      "n": 24,
+      "alerts": 24,
+      "alert_rate": 1.0,
+      "metrics": {
+        "n": 24,
+        "positive": 24,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": null,
+        "confusion": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 24
+        },
+        "pr_auc": null,
+        "roc_auc": null
+      }
+    },
+    "either": {
+      "n": 24,
+      "alerts": 24,
+      "alert_rate": 1.0,
+      "metrics": {
+        "n": 24,
+        "positive": 24,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "false_positive_rate": null,
+        "confusion": {
+          "tn": 0,
+          "fp": 0,
+          "fn": 0,
+          "tp": 24
+        },
+        "pr_auc": null,
+        "roc_auc": null
+      }
+    }
+  },
+  "histor_unlabeled": {
+    "original": {
+      "n": 21762,
+      "alerts": 23,
+      "alert_rate": 0.0010568881536623471
+    },
+    "relation": {
+      "n": 21762,
+      "alerts": 65,
+      "alert_rate": 0.002986857825567503
+    },
+    "either": {
+      "n": 21762,
+      "alerts": 85,
+      "alert_rate": 0.003905891002665196
+    }
+  },
+  "warning": "Inspected 24 and MCPTox test were examined during development; HISTOR has no truth labels."
+}

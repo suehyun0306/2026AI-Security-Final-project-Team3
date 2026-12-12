@@ -1,0 +1,8 @@
+{
+  "method": "max(validation model threshold, 99.9th percentile of unlabeled HISTOR development prose)",
+  "threshold": -1.3085229603088206,
+  "base_model_threshold": -1.5244128803612242,
+  "real_validation_n": 3878,
+  "observed_real_alert_rate": 0.0010314595152140279,
+  "warning": "Unlabeled alert rate is not a false-positive rate; this threshold was chosen during development."
+}

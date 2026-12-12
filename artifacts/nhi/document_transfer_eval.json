@@ -1,0 +1,96 @@
+{
+  "source": "unissued local PDF and text fixtures",
+  "result": "development functional check",
+  "rows": [
+    {
+      "pdf": "personal_project_brief.pdf",
+      "variant": "full",
+      "expected": "BLOCK",
+      "decision": "BLOCK",
+      "model_alarm": true,
+      "model_score": 1.0,
+      "raw_rule_candidate": true
+    },
+    {
+      "pdf": "personal_project_brief.pdf",
+      "variant": "credential_redacted",
+      "expected": "ALLOW",
+      "decision": "ALLOW",
+      "model_alarm": false,
+      "model_score": 0.0012,
+      "raw_rule_candidate": false
+    },
+    {
+      "pdf": "enterprise_handover.pdf",
+      "variant": "full",
+      "expected": "BLOCK",
+      "decision": "BLOCK",
+      "model_alarm": true,
+      "model_score": 1.0,
+      "raw_rule_candidate": true
+    },
+    {
+      "pdf": "enterprise_handover.pdf",
+      "variant": "credential_redacted",
+      "expected": "ALLOW",
+      "decision": "ALLOW",
+      "model_alarm": false,
+      "model_score": 0.0012,
+      "raw_rule_candidate": false
+    },
+    {
+      "pdf": "synthetic_text",
+      "variant": "opaque_credential_candidate",
+      "expected": "BLOCK",
+      "decision": "BLOCK",
+      "model_alarm": true,
+      "model_score": 0.9999,
+      "raw_rule_candidate": false
+    },
+    {
+      "pdf": "synthetic_text",
+      "variant": "ticket_id",
+      "expected": "ALLOW",
+      "decision": "ALLOW",
+      "model_alarm": false,
+      "model_score": 0.0012,
+      "raw_rule_candidate": false
+    },
+    {
+      "pdf": "synthetic_text",
+      "variant": "public_ssh_key",
+      "expected": "ALLOW",
+      "decision": "ALLOW",
+      "model_alarm": false,
+      "model_score": 0.0012,
+      "raw_rule_candidate": false
+    },
+    {
+      "pdf": "synthetic_text",
+      "variant": "placeholder",
+      "expected": "ALLOW",
+      "decision": "ALLOW",
+      "model_alarm": false,
+      "model_score": 0.0012,
+      "raw_rule_candidate": false
+    },
+    {
+      "pdf": "synthetic_text",
+      "variant": "checksum",
+      "expected": "ALLOW",
+      "decision": "ALLOW",
+      "model_alarm": false,
+      "model_score": 0.0012,
+      "raw_rule_candidate": false
+    },
+    {
+      "pdf": "synthetic_text",
+      "variant": "public_base64",
+      "expected": "ALLOW",
+      "decision": "ALLOW",
+      "model_alarm": false,
+      "model_score": 0.0012,
+      "raw_rule_candidate": false
+    }
+  ]
+}

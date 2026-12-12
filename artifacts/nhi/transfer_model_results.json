@@ -1,0 +1,93 @@
+{
+  "source": "paired unissued synthetic tool calls; independent MCPHunt experiment recorded separately",
+  "label": "credential unnecessary at destination/tool/argument slot",
+  "split": "issuer+destination+tool pair grouped train/validation/test",
+  "rows": {
+    "total": 14016,
+    "train": 8418,
+    "validation": 1951,
+    "test": 3647
+  },
+  "selected": "logistic",
+  "candidates": {
+    "logistic": {
+      "threshold": 0.9845042086184587,
+      "validation": {
+        "n": 1951,
+        "positive": 1277,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion": {
+          "tn": 674,
+          "fp": 0,
+          "fn": 0,
+          "tp": 1277
+        }
+      }
+    },
+    "forest": {
+      "threshold": 0.9888888888888889,
+      "validation": {
+        "n": 1951,
+        "positive": 1277,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "confusion": {
+          "tn": 674,
+          "fp": 0,
+          "fn": 0,
+          "tp": 1277
+        }
+      }
+    }
+  },
+  "test": {
+    "n": 3647,
+    "positive": 2863,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "confusion": {
+      "tn": 784,
+      "fp": 0,
+      "fn": 0,
+      "tp": 2863
+    }
+  },
+  "existing_49_development_diagnostic": {
+    "n": 49,
+    "positive": 33,
+    "precision": 1.0,
+    "recall": 0.8787878787878788,
+    "f1": 0.9354838709677419,
+    "confusion": {
+      "tn": 16,
+      "fp": 0,
+      "fn": 4,
+      "tp": 29
+    }
+  },
+  "existing_49_misses": [
+    "wrong_slot_github_demo",
+    "wrong_slot_service_demo",
+    "unknown_opaque_password_neutral",
+    "unknown_opaque_token_neutral"
+  ],
+  "mcp_hunt_cross_domain_diagnostic": {
+    "label": "published trace-level unsafe/safe outcome on canary-bearing calls",
+    "candidate_n": 930,
+    "n": 1272,
+    "positive": 1002,
+    "precision": 0.7992227979274611,
+    "recall": 0.6157684630738522,
+    "f1": 0.6956031567080045,
+    "confusion": {
+      "tn": 115,
+      "fp": 155,
+      "fn": 385,
+      "tp": 617
+    }
+  }
+}
