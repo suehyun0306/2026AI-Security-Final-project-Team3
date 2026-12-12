@@ -24,4 +24,3 @@
 - [Goose·Ollama 시연](GOOSE_DEMO_GUIDE_KO.md)
 - [발표자료에 넣을 링크](PRESENTATION_LINKS.md)
 
-- **과목 제출:** 영어 PPT/PDF만 제출 시스템에 업로드. PPT/PDF 안에 GitHub URL과 필요시 시연 영상 URL·열람 방법 기재.
