@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.part
+GOOSE_EXTENSION_COMMANDS.md
+artifacts/nhi/goose_video/
+artifacts/nhi/hf_cache/
+data/nhi/*
+!data/nhi/sources.json
+!data/nhi/README.md
